@@ -1,6 +1,3 @@
-# BuffaloNet-3B
-Buffalo-Net (fine-tuned on Qwen2.5-VL-3B): Open-source Vision-Language AI for Indian farmers to detect cattle diseases, screen newborn calves (padwa) for roundworms &amp; anemia, and get instant care advice from a photo.
-
 <p align="center">
   <img src="assets/buffalo-net-banner.png" alt="Buffalo-Net Logo" width="600"/>
 </p>
@@ -13,8 +10,11 @@ Buffalo-Net (fine-tuned on Qwen2.5-VL-3B): Open-source Vision-Language AI for In
 
 ---
 
+# BuffaloNet-3B
+Buffalo-Net (fine-tuned on Qwen2.5-VL-3B): Open-source Vision-Language AI for Indian farmers to detect cattle diseases, screen newborn calves (padwa) for roundworms &amp; anemia, and get instant care advice from a photo.
+
 ## Overview
-**Buffalo-Net** is an open-source multimodal Vision-Language model fine-tuned on `Qwen2.5-VL-3B-Instruct` for Indian livestock healthcare and dairy advisory. In rural India, delayed detection of cattle diseases and high mortality in newborn calves (*taru padwa*) lead to severe financial losses for farmers. Buffalo-Net bridges this gap by analyzing smartphone photos alongside simple symptom descriptions to provide early disease screening, parasitic and anemia checks in calves, breed identification, and actionable first-aid protocols.
+**BuffaloNet-3B** Buffalo-Net (fine-tuned on Qwen2.5-VL-3B):is an open-source multimodal Vision-Language model fine-tuned on `Qwen2.5-VL-3B-Instruct` for Indian livestock healthcare and dairy advisory. In rural India, delayed detection of cattle diseases and high mortality in newborn calves (*taru padwa*) lead to severe financial losses for farmers. Buffalo-Net bridges this gap by analyzing smartphone photos alongside simple symptom descriptions to provide early disease screening, parasitic and anemia checks in calves, breed identification, and actionable first-aid protocols.
 
 ## Problems Solved
 1. **Adult Cattle & Buffalo Diseases:** Early visual and multimodal screening for high-loss conditions including Foot-and-Mouth Disease (*Khurpaka-Munhpaka*), Mastitis (*Thanela*), Lumpy Skin Disease (LSD), Hemorrhagic Septicemia (*Galaghontu*), Bloat (*Afra*), and Milk Fever.
