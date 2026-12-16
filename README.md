@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/buffalo-net-banner.jpg" alt="Buffalo-Net Logo" width="600"/>
+  <img src="assets/buffalo-net-banner.gif" alt="Buffalo-Net Logo" width="600"/>
 </p>
 
 <h1 align="center">Buffalo-Net</h1>
