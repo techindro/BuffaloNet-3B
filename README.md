@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/buffalo-net-banner.jpg" alt="Buffalo-Net Logo" width="600"/>
+  <img src="assets/buffalo-net-banner.png" alt="Buffalo-Net Logo" width="600"/>
 </p>
 
 <h1 align="center">Buffalo-Net</h1>
@@ -65,7 +65,7 @@ print(processor.decode(output, skip_special_tokens=True))
 * **Dairy Cooperatives & Field Workers:** Rapid herd health monitoring and automated deworming reminders.
 
 ## Author
-**Shubham Patel** ([@techindro](https://github.com)) — Lead Engineer & AI Researcher
+**Shubham Patel** ([@techindro](https://github.com/techindro)) — Lead Engineer & AI Researcher
 
 ## Disclaimer
 *Buffalo-Net is a research and decision-support tool intended for early screening and educational awareness. It is not a substitute for professional veterinary diagnosis or prescription. Always consult a certified veterinarian for clinical treatment.*
