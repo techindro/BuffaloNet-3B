@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/techindro/Buffalo-Net-3B/main/assets/buffalo-net-banner.png" alt="Buffalo-Net Logo" width="600"/>
+ <img src="https://user76525.na.imgto.link/public/20261216/06f7c5bd4a3b1aeda9e1e6f4-buffalo-net-banner.avif" alt="buffalo-net-banner.avif" width="600"/>
 </p>
 
 <h1 align="center">Buffalo-Net</h1>
